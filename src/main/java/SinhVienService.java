@@ -21,6 +21,7 @@ public class SinhVienService {
         return true;
     }
     public boolean Themsv(SinhVien sp){
-
+        dsSinhVien.add(sp);
+        return true;
     }
 }

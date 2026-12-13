@@ -9,5 +9,4 @@ class SinhVienServiceTest {
     public void Setup(){
         service = new SinhVienService();
     }
-    @Test
 }
